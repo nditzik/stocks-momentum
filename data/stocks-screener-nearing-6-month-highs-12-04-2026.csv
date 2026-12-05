@@ -1,0 +1,33 @@
+Symbol,Name,Industry,Latest,%Change,"1M #Hi",Trend,Opinion,"Wtd Alpha","52W %Chg","100D MA","50D MA","150D MA","20D MA","14D RSI","1Y vs IDX","YTD vs IDX","200D Avg Vol",Direction,Strength,"14D Stoch %K","50D RelVol","BB Lower","BB Upper",BB%
+CBRL,"Cracker Barrel","Retail - Restaurants",75.03,+3.83%,7,Buy,"100% Buy",+147.51,+164.38%,59.97,66.17,53.37,71.33,58.92,+157.96,+188.79,1065290,Strengthening,Maximum,75.55%,1.1,62.78,79.88,72%
+PRCH,"Porch Group Inc","Insurance - Proprty & Casualty",21.7,-0.46%,3,Buy,"100% Buy",+134.90,+125.10%,17.55,19.31,15.59,21.26,56.48,+118.68,+131.08,1711933,Average,Maximum,78.14%,0.51,19.69,22.83,64%
+VCTR,"Victory Capital Holdings Inc Cl A","Finance - Investment Mgmt",125,-2.50%,5,Buy,"100% Buy",+98.35,+98.16%,111.74,115.04,103.35,121.04,58.88,+91.74,+91.53,620895,Strengthening,Strong,87.03%,0.83,110.82,131.27,69%
+EWTX,"Edgewise Therapeutics Inc","Medical - Biomedical",48.36,-0.56%,6,Buy,"88% Buy",+95.32,+103.96%,42.24,41.74,40.47,45.75,62.75,+97.54,+88.28,1338208,Average,Strong,87.57%,0.84,40.04,51.45,73%
+CROX,"Crocs Inc","Textile - Apparel",161.09,-2.14%,7,Buy,"100% Buy",+77.83,+82.56%,132.99,139.73,127.67,159.85,60.06,+76.14,+81.77,1185162,Average,Maximum,65.97%,0.64,153.8,165.9,60%
+ANF,"Abercrombie & Fitch Company","Retail - Apparel & Shoes",184.17,+3.43%,5,Buy,"100% Buy",+67.18,+92.53%,137.65,155.13,119.36,160.78,63.37,+86.11,+39.72,1413080,Strengthening,Maximum,81.87%,1.1,124.01,197.55,82%
+CBLL,"Ceribell Inc","Medical Products",29.53,+0.20%,7,Buy,"100% Buy",+58.77,+54.20%,24.28,26.69,22.42,28,60.71,+47.78,+28.06,391745,Strengthening,Maximum,88.36%,1.99,24.79,31.21,74%
+KOD,"Kodiak Sciences Inc","Medical - Biomedical",119.03,-1.72%,11,Buy,"100% Buy",+52.39,+380.74%,68.33,98.03,57.94,108.71,65.43,+374.32,+319.12,1157020,Strengthening,Maximum,93.10%,0.32,92.36,125.05,82%
+MAR,"Marriot Int Cl A","Hotels & Motels",423.03,-0.24%,3,Buy,"100% Buy",+44.30,+42.92%,375.46,397.73,375.07,421.27,58.76,+36.50,+29.76,1541848,Average,Maximum,75.62%,0.85,409.87,432.67,58%
+VNT,"Vontier Corp","Technology Services",45.77,-0.78%,8,Buy,"100% Buy",+42.30,+27.03%,35.12,37.92,33.22,44.28,71.08,+20.61,+16.50,1512877,Strengthening,Maximum,80.21%,1.24,41.79,46.78,80%
+DRI,"Darden Restaurants","Retail - Restaurants",243.13,-0.35%,10,Buy,"100% Buy",+38.34,+37.94%,215.84,220,211.19,235.29,64.51,+31.52,+25.52,1225629,Strengthening,Maximum,90.78%,1.01,221.53,249.05,78%
+DIS,"Walt Disney Company","Media Conglomerates",130.03,+0.06%,8,Buy,"100% Buy",+33.13,+23.29%,108.97,114.58,106.34,122.73,71.11,+16.87,+7.69,9858104,Strengthening,"Top 1%",92.28%,1,112.73,132.74,86%
+AURA,"Aura Biosciences Inc","Medical - Biomedical",8.01,-2.08%,9,Buy,"56% Buy",+31.92,+24.19%,7.01,6.77,7.08,7.48,64.27,+17.77,+40.37,640235,Weakening,Average,88.03%,0.65,6.55,8.42,78%
+NDAQ,"Nasdaq Inc","Securities Exchanges",111.24,-0.30%,3,Buy,"100% Buy",+30.81,+23.20%,98.37,101.86,94.71,108.15,63.41,+16.78,+7.93,3523275,Strengthening,Maximum,84.21%,1.02,102.95,113.35,80%
+IEX,"Idex Corp","Machinery - General Industrial",236.56,-0.90%,5,Sell,"72% Buy",+29.87,+32.13%,231.03,233.05,226.49,232.58,54.53,+25.71,+26.34,714639,Average,Average,81.48%,0.75,221.23,243.93,68%
+SBUX,"Starbucks Corp","Retail - Restaurants",109.37,-0.03%,2,Buy,"72% Buy",+27.06,+28.67%,102.86,102.19,102.78,107.9,58.69,+22.25,+23.28,7767760,Weakening,Good,73.23%,0.72,104.04,111.77,69%
+EMR,"Emerson Electric Company","Machinery - Electrical",166.98,-1.49%,3,Hold,"96% Buy",+24.05,+22.20%,157.51,162.59,151.77,163.11,54.9,+15.78,+19.21,2799502,Average,Strong,82.94%,1.13,152.83,173.38,69%
+EL,"Estee Lauder Companies","Cosmetics & Toiletries",114.03,-1.81%,4,Buy,"100% Buy",+23.09,+9.83%,98.77,105.09,93.76,110.12,58.09,+3.41,+2.29,3704917,Strengthening,Strong,86.47%,0.93,100.09,120.15,69%
+APD,"Air Products and Chemicals","Chemical - Diversified",318.48,-1.59%,2,Buy,"100% Buy",+22.34,+21.73%,299.98,302.03,296.72,312.41,57.2,+15.31,+22.33,1188463,Strengthening,Strong,87.14%,0.8,299.27,325.55,73%
+ATR,Aptargroup,"Containers - Paper Products",143.12,+0.63%,1,Buy,"100% Buy",+20.59,+17.29%,131.96,133.17,127.9,142.89,57.92,+10.87,+10.75,493660,Strengthening,Strong,54.00%,0.8,139.56,146.22,53%
+SNY,"Sanofi-Aventis S.A. ADR","Large Cap Pharma",53.77,-0.65%,10,Buy,"88% Buy",+19.32,+9.96%,44.38,44.98,44.02,50.06,71.45,+3.54,+4.36,3474066,Strengthening,Maximum,90.78%,1.16,43.79,56.32,80%
+ICE,"Intercontinental Exchange","Securities Exchanges",176.49,-0.10%,4,Buy,"100% Buy",+17.23,+10.92%,159.85,165.69,154.03,175.81,57.36,+4.50,+2.37,3628634,Average,Maximum,68.50%,0.8,169.48,182.14,55%
+AEE,"Ameren Corp","Utility - Electric Power",113.76,-0.42%,2,Buy,"56% Buy",+13.24,+12.80%,107.99,108.49,108.8,113.55,57.56,+6.38,+7.32,1761971,Weakening,Average,66.07%,1.23,111.62,115.49,55%
+BEKE,"Ke Holdings Inc ADR","Internet - Services",18.46,0.00%,1,Buy,"100% Buy",+11.37,+9.88%,17.39,17.76,17.1,18.32,53.99,+3.46,+10.53,4550980,Average,Strong,68.05%,0.56,17.69,18.94,61%
+BAM,"Brookfield Asset Management Ltd","Finance - Misc Services",54.16,-2.26%,6,Buy,"88% Buy",+8.75,+2.34%,49.25,48.92,48.6,52.34,61.8,-4.08,-3.22,3160351,Average,Good,91.61%,0.76,48.55,56.13,74%
+PAR,"Par Technology Corp","Financial Transaction Services",24.3,-0.41%,10,Buy,"100% Buy",+4.30,-29.50%,18.22,18.92,17.28,22.77,66.53,-35.92,-39.62,1330299,Strengthening,Average,86.49%,0.45,20.2,25.35,80%
+BRO,"Brown & Brown","Insurance - Brokers",75.26,-0.46%,3,Buy,"88% Buy",+3.88,-5.50%,69.46,69.44,66.42,73.82,55.41,-11.92,-12.17,2766447,Strengthening,Average,61.24%,0.73,69.13,78.52,65%
+ATAT,"Atour Lifestyle Holdings ADR","Leisure & Recreation Services",39.87,-0.20%,6,Buy,"88% Buy",+2.90,-6.69%,34.46,35.12,34.39,38.65,62.48,-13.11,-5.41,1051656,Strengthening,Strong,70.76%,0.88,35.46,41.83,69%
+INSM,"Insmed Inc","Medical - Biomedical",170.5,0.00%,13,Buy,"72% Buy",-0.86,-16.85%,119.25,119.48,115.37,143.67,82.5,-23.27,-8.63,3836572,Average,Strong,98.56%,1.2,96.43,190.91,78%
+CPB,"The Campbell's Company","Food - Misc & Diversified",23.39,-0.97%,4,Buy,"40% Buy",-13.19,-20.33%,21.9,21.48,21.75,23.36,54.56,-26.75,-22.67,8077882,Weakest,Weak,55.01%,0.92,22.15,24.56,51%
+YALA,"Yalla Group Ltd ADR","Internet - Software",5.77,+0.52%,3,Buy,"24% Buy",-15.55,-18.62%,5.51,5.57,5.62,5.64,55.45,-25.04,-23.46,332677,Weakening,Minimum,68.10%,0.59,5.36,5.93,72%
+"Downloaded from Barchart.com as of 12-04-2026 09:09pm CST"
