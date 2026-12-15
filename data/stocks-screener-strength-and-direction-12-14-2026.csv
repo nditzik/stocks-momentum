@@ -1,0 +1,215 @@
+Symbol,Name,Industry,Latest,%Change,"1M #Hi",Trend,Opinion,"Wtd Alpha","52W %Chg","100D MA","50D MA","150D MA","20D MA","14D RSI","1Y vs IDX","YTD vs IDX","200D Avg Vol",Direction,Strength,"14D Stoch %K","50D RelVol","BB Lower","BB Upper",BB%
+CDNA,"Caredx Inc","Medical Services",82.85,+2.07%,5,Buy,"100% Buy",+251.34,+302.97%,62.76,75.28,50.6,79.1,55.75,+300.67,+337.73,1043547,Strengthening,Maximum,57.06%,1.11,69.43,88.78,69%
+ETON,"Eton Pharmaceutcials Inc","Medical - Biomedical",63.33,+2.39%,4,Buy,"88% Buy",+218.57,+279.22%,56.43,58.25,49.02,64.24,51.79,+276.92,+272.48,526312,Average,Good,22.55%,0.77,58.64,69.85,42%
+XNCR,"Xencor Inc","Medical - Drugs",37.5,-1.08%,8,Buy,"88% Buy",+190.97,+127.00%,28.41,32.64,23.52,37.95,51.78,+124.70,+142.91,1167586,Weakening,Maximum,45.03%,1.03,32.63,43.28,46%
+HNGE,"Hinge Health Inc Cl A","Medical Information Systems",117.56,+2.17%,3,Buy,"100% Buy",+150.38,+136.54%,100.34,112.17,90.32,114.42,53.91,+134.24,+151.06,1665765,Average,Strong,66.78%,0.99,104.34,124.5,66%
+REPL,"Replimune Group Inc","Medical - Biomedical",24.12,+0.33%,7,Buy,"100% Buy",+142.75,+136.94%,15.99,18.73,13.59,23.16,59.22,+134.64,+146.12,4680316,Strengthening,Maximum,58.66%,1.01,18.26,28.06,60%
+KNSA,"Kiniksa Pharmaceuticals International Plc","Medical - Biomedical",103.99,+0.91%,8,Buy,"100% Buy",+138.73,+150.04%,84.63,92.25,75.36,101.8,55.72,+147.74,+150.07,711833,Strongest,Maximum,46.04%,0.62,91.28,112.32,60%
+MGRT,"Mega Fortune Company Limited","Internet - Software",148,-13.25%,5,Buy,"100% Buy",+127.75,"+3,002.73%",111.36,122.29,106.18,136.26,56.93,"+3,000.43","+1,868.68",32797,Strongest,Good,66.44%,1.74,108.46,164.06,71%
+SN,"Sharkninja Inc","Consumer Prdts - Misc Discr",239.26,-0.82%,11,Hold,"96% Buy",+123.91,+112.35%,196.16,216.95,175.04,238.75,53.42,+110.05,+111.79,1930285,Strengthening,Maximum,49.21%,0.94,208.8,268.7,51%
+CON,"Concentra Group Holdings Parent Inc","Medical Services",43,-0.26%,6,Buy,"88% Buy",+121.32,+116.41%,37.63,41.12,34.51,43.13,52.43,+114.11,+116.47,931678,Weakening,Maximum,45.90%,0.57,41.53,44.73,46%
+TENB,"Tenable Holdings Inc","Internet - Software",52.21,-1.17%,8,Buy,"100% Buy",+120.81,+98.67%,40.22,45.3,37.01,48.96,57.13,+96.37,+119.86,3672635,Strengthening,Maximum,64.48%,1.49,38.14,59.78,65%
+PANW,"Palo Alto Networks",Security,430.13,-2.20%,7,Buy,"100% Buy",+119.59,+124.39%,369.74,377.63,344.79,396.27,58.54,+122.09,+131.48,7400449,Average,Strong,68.83%,0.82,292.12,500.43,66%
+LFST,"Lifestance Health Group Inc","Medical - Outpatient & Hm Care",14.67,+1.59%,4,Buy,"100% Buy",+117.99,+112.30%,12.76,13.48,11.57,14.18,57.23,+110.00,+106.35,4907916,Strengthening,Strong,88.52%,0.61,13.24,15.13,76%
+SG,"Sweetgreen Inc Cl A","Retail - Restaurants",12.68,-3.57%,5,Buy,"88% Buy",+117.15,+74.66%,9.21,11.6,8.88,12.78,51.51,+72.36,+85.54,5182464,Weakening,Maximum,52.06%,0.88,11.21,14.34,47%
+NAVN,"Navan Inc Cl A","Internet - Software",31.1,-3.45%,9,Buy,"100% Buy",+116.71,+113.75%,26.04,26.47,24.78,28.34,59.9,+111.45,+80.05,3575833,Strengthening,Strong,68.02%,1.17,22.98,33.7,76%
+CIX,"Compx International Inc","Office Supply & Forms",45.1,-13.40%,7,Buy,"88% Buy",+111.57,+106.69%,37.28,41.31,33.24,46.05,49.82,+104.39,+91.78,12108,Average,Maximum,69.42%,2.65,38.67,53.44,44%
+GEO,"Geo Group Inc","Government Services",33.7,+0.66%,6,Buy,"88% Buy",+106.49,+100.24%,30.91,30.61,29.69,32.44,59.4,+97.94,+107.03,2267863,Average,Good,81.34%,0.48,29.16,35.72,69%
+STGW,"Stagwell Inc","Advertising Marketing Services",10.73,-1.33%,4,Hold,"80% Buy",+103.97,+91.01%,9.44,10.28,8.61,11.15,46.09,+88.71,+117.50,1605126,Average,Strong,30.13%,0.61,10.29,12.01,26%
+OKTA,"Okta Inc Cl A",Security,196.33,+0.42%,6,Buy,"72% Buy",+99.63,+117.71%,184.04,203.32,162.96,204.13,47.06,+115.41,+125.02,3913508,Weakening,Good,18.98%,0.54,175.77,232.49,36%
+KIDS,"Orthopediatrics Corp","Medical Instruments",32.85,+0.55%,10,Buy,"88% Buy",+98.55,+86.65%,26.03,29.3,23.59,32.89,54.74,+84.35,+82.94,210744,Strengthening,Maximum,29.64%,0.66,31.11,34.67,49%
+PLX,"Protalix Biotherapeutics","Medical - Biomedical",3.31,-1.78%,11,Buy,"100% Buy",+96.83,+84.92%,2.71,2.87,2.53,3.17,57.93,+82.62,+81.86,861134,Strengthening,Maximum,70.71%,2.31,2.87,3.48,72%
+OSPN,"Onespan Inc","Internet - Software",24.17,-2.56%,10,Buy,"100% Buy",+94.82,+86.46%,19.17,21.76,17.49,23.93,54.05,+84.16,+86.17,573068,Strengthening,Maximum,56.80%,0.76,21.59,26.26,55%
+ROIV,"Roivant Sciences Ltd","Medical - Biomedical",43.94,+0.57%,8,Buy,"100% Buy",+94.67,+98.82%,37.89,39.19,35.91,43.06,56.16,+96.52,+100.46,6695717,Strongest,Maximum,51.73%,1.23,36.89,49.22,57%
+TGTX,"Tg Therapeutics","Medical - Biomedical",64.11,-0.91%,6,Buy,"88% Buy",+92.32,+104.50%,57.46,61.21,54.41,67,46.89,+102.20,+113.03,2120485,Weakening,Strong,22.71%,1.03,61.61,72.39,23%
+ADPT,"Adaptive Biotechnologies Corp","Medical - Biomedical",29.92,-0.76%,10,Buy,"100% Buy",+92.12,+93.78%,26.78,27.96,23.87,29.76,52.31,+91.48,+82.21,2327772,Weakening,Strong,53.67%,0.74,27.12,32.4,53%
+AMPL,"Amplitude Inc Cl A","Technology Services",18.46,-0.11%,7,Buy,"100% Buy",+90.53,+64.09%,14.74,17.06,12.38,18.14,54.2,+61.79,+57.38,2106097,Average,Maximum,53.68%,1.16,15.76,20.53,57%
+RXO,"Rxo Inc","Transportation - Services",29.25,-0.17%,11,Buy,"100% Buy",+90.49,+89.57%,24.94,28.68,25.3,29.09,57.41,+87.27,+129.38,2609050,Strengthening,Good,58.57%,1.29,28.25,29.93,59%
+CLMB,"Climb Global Solutions Inc","Technology Services",44.18,+3.68%,9,Buy,"100% Buy",+85.55,+63.75%,33.77,38.99,30.15,43.12,57.55,+61.45,+69.89,185578,Strongest,Maximum,52.49%,0.77,40.42,45.81,70%
+QLYS,"Qualys Inc",Security,232.44,0.00%,8,Buy,"100% Buy",+81.64,+52.39%,189.84,205.34,167.3,213.02,57.56,+50.09,+72.87,788270,Strengthening,Strong,64.98%,0.77,167.33,258.71,71%
+IBTA,"Ibotta Inc Cl A","Technology Services",52.85,-2.29%,3,Hold,"80% Buy",+79.80,+146.96%,44.82,52.63,40.6,56.13,41.8,+144.66,+130.48,278265,Weakening,Strong,26.56%,1,52.5,59.75,5%
+CNK,"Cinemark Holdings Inc","Movie & TV Production & Dist",40.65,+0.97%,3,Hold,"96% Buy",+78.18,+64.91%,37.65,39.03,35.21,39.16,59.65,+62.61,+72.88,2143691,Strengthening,Strong,90.78%,1.02,37.2,41.12,88%
+DCTH,"Delcath Systems Inc","Medical Instruments",20.4,-1.45%,3,Buy,"100% Buy",+77.89,+96.72%,16.52,17.46,14.99,19.92,57.62,+94.42,+99.95,489868,Strengthening,Maximum,64.89%,0.6,18.82,21.02,72%
+VIA,"Via Transportation Inc Cl A","Transportation - Services",41.92,+2.49%,6,Hold,"80% Buy",+74.56,+40.67%,32.64,39.4,27.14,44.78,47.86,+38.37,+42.47,854899,Strengthening,Strong,22.63%,0.97,40.3,49.26,18%
+CMTV,"Community Bancorp Inc VT","Banks - Northeast",47.76,-7.41%,4,Hold,"80% Buy",+73.31,+97.36%,43.22,45.69,41.83,48.73,48.89,+95.06,+89.85,34416,Average,Good,68.76%,2.27,46.26,51.21,30%
+RPRX,"Royalty Pharma Plc Cl A","Medical - Biomedical",68.7,-0.71%,5,Hold,"80% Buy",+72.68,+78.95%,62.74,66.06,60.27,70.2,47.38,+76.65,+75.77,3405309,Weakening,Strong,25.38%,2.31,67.26,73.15,24%
+GRDN,"Guardian Pharmacy Services Inc Cl A","Medical - Drugs",52.57,-0.19%,8,Buy,"100% Buy",+72.33,+74.19%,43.25,45.61,42.15,51.12,59.28,+71.89,+72.68,529826,Strengthening,Maximum,64.27%,0.81,46.71,55.53,66%
+GCT,"Gigacloud Technology Inc Cl A","Technology Services",67.75,-4.85%,8,Buy,"100% Buy",+72.16,+67.84%,56.08,62.07,49.07,66.66,53.21,+65.54,+70.45,683938,Average,Maximum,77.23%,0.91,58.23,75.1,56%
+AZTA,"Azenta Inc","Medical Information Systems",46.16,+0.72%,6,Buy,"88% Buy",+71.00,+30.76%,37.4,42.29,32.64,47.7,51.09,+28.46,+36.76,970140,Strengthening,Maximum,24.19%,0.67,44.7,50.7,24%
+GMAB,"Genmab A/S ADR","Medical - Biomedical",52.9,-5.10%,9,Hold,"80% Buy",+70.99,+68.96%,41.12,49.57,36.33,55.33,46.37,+66.66,+69.72,2846908,Average,Strong,41.30%,1.1,49.73,60.93,28%
+BOX,"Box Inc","Internet - Software",45.37,-1.18%,7,Hold,"80% Buy",+70.46,+50.58%,38.11,43.03,34.36,46.23,49.46,+48.28,+49.66,2671449,Average,Strong,34.33%,1.04,41.68,50.79,41%
+ATRC,"Atricure Inc","Medical Products",60.15,+1.66%,4,Hold,"80% Buy",+69.17,+41.93%,53.42,57.73,45.53,57.12,54.79,+39.63,+50.02,889727,Strengthening,Strong,48.06%,0.49,50.74,63.49,74%
+APPN,"Appian Corp Cl A","Internet - Software",55.69,+1.09%,3,Buy,"100% Buy",+68.01,+47.21%,42.74,50.07,36.2,54.94,56.15,+44.91,+55.20,903323,Strongest,Maximum,50.52%,0.94,51.86,58.01,62%
+RGR,"Sturm Ruger & Company","Leisure & Recreational Prdcts",52.81,+1.77%,4,Buy,"100% Buy",+67.55,+61.35%,43.8,48.64,42.14,51.8,57.19,+59.05,+59.72,218736,Strongest,Maximum,52.30%,0.32,50.11,53.49,80%
+TRNS,"Transcat Inc","Industrial Controls",104.79,-1.49%,5,Buy,"100% Buy",+65.31,+86.46%,92.04,95.88,90.1,103.33,53.37,+84.16,+82.69,145363,Average,Strong,62.44%,0.51,92.43,114.23,57%
+IPAR,"Interparfums Inc","Consumer Prdts - Misc Discr",137.51,+0.15%,7,Buy,"88% Buy",+64.35,+63.31%,122.03,126.97,115.86,138.16,55.27,+61.01,+60.07,259789,Strengthening,Strong,28.07%,1.38,131.87,144.45,45%
+SAIC,"Science Applications International","IT Services",155.88,-2.54%,2,Buy,"100% Buy",+62.35,+55.60%,136.58,146.49,127.09,153.64,52.44,+53.30,+52.83,526008,Average,Maximum,53.25%,0.88,134.56,172.72,56%
+FIGS,"Figs Inc Cl A","Retail - Apparel & Shoes",21.41,-2.68%,5,Buy,"88% Buy",+61.92,+78.86%,16.85,20.35,14.98,21.55,50.73,+76.56,+86.44,3350723,Average,Strong,44.10%,0.65,19.95,23.15,46%
+CRVL,"Corvel Corp","Business Services",88.84,-0.65%,7,Buy,"88% Buy",+61.43,+27.04%,76.43,84.94,71.21,90.04,51.64,+24.74,+29.25,205130,Weakening,Strong,35.44%,0.73,85.55,94.53,37%
+DRH,"Diamondrock Hospitality Company","REIT - Equity Trust Other",14.67,-1.68%,8,Buy,"100% Buy",+60.70,+58.77%,13.3,14.08,12.76,14.6,53.45,+56.47,+61.70,2588101,Average,Maximum,67.24%,1.07,14.02,15.19,56%
+APLE,"Apple Hospitality REIT Inc","REIT - Equity Trust Other",19.22,-3.22%,10,Hold,"80% Buy",+60.12,+58.58%,17.37,18.65,16.85,19.71,46.05,+56.28,+60.16,3020425,Weakening,Strong,38.82%,0.79,18.97,20.44,17%
+ICLR,"Icon Plc","Medical Services",199.01,+0.23%,10,Buy,"88% Buy",+60.00,+6.66%,179.83,192.35,169.4,201.02,48.54,+4.36,+7.18,1001099,Weakening,Good,37.77%,0.43,185.81,216.22,43%
+FLYW,"Flywire Corp Voting","Internet - Software",22.35,-1.30%,6,Buy,"88% Buy",+59.95,+51.35%,19.33,20.87,18.37,22.77,50.45,+49.05,+55.84,2026002,Weakening,Maximum,36.21%,0.69,20.89,24.64,39%
+CVLT,"Commvault Systems","Computer - Software",163.81,-3.24%,8,Buy,"100% Buy",+59.90,+34.72%,149.61,161.07,142.57,162.01,49.59,+32.42,+28.64,784076,Average,Good,54.53%,0.8,139.75,184.28,54%
+SENS,"Senseonics Holdings Inc","Medical Information Systems",10.38,-4.16%,4,Buy,"100% Buy",+59.48,+51.53%,8.76,9.18,7.85,9.57,54.9,+49.23,+86.01,780210,Weakening,Strong,60.81%,0.99,7.52,11.63,70%
+LNG,"Cheniere Energy","Oil - US Exploration & Product",314,+1.55%,4,Buy,"100% Buy",+59.33,+65.82%,285.73,299.37,271.88,310.59,53.65,+63.52,+59.50,2397361,Strengthening,Strong,60.82%,1.44,287.62,333.56,57%
+KNTK,"Kinetik Holdings Inc","Oil - Field Services",57.03,+0.74%,4,Buy,"100% Buy",+57.68,+56.46%,53.81,55.06,52,56.52,52.21,+54.16,+56.17,1247566,Strengthening,Strong,58.95%,0.39,51.49,61.56,55%
+NRC,"Nrc Health","Business Information",25.62,-0.85%,4,Buy,"88% Buy",+56.85,+45.24%,22.55,24.1,21.77,26.05,49.67,+42.94,+34.46,118268,Weakening,Strong,34.68%,0.8,24.66,27.44,34%
+POWW,"Outdoor Holding Company","Aerospace - Defense Equipment",2.77,-2.12%,5,Buy,"100% Buy",+56.18,+39.90%,2.34,2.47,2.28,2.71,57.67,+37.60,+59.96,692477,Strongest,Maximum,51.72%,2.18,2.46,2.95,63%
+FROG,"Jfrog Ltd","Internet - Software",104.28,+0.58%,4,Buy,"88% Buy",+54.87,+51.17%,96.07,102.4,91.39,110.39,47.23,+48.87,+64.92,2589847,Weakening,Strong,34.27%,0.95,98.89,121.89,23%
+EXEL,"Exelixis Inc","Medical - Biomedical",66.64,-1.68%,2,Buy,"88% Buy",+54.08,+63.01%,61.06,66.28,58.35,67.76,45.64,+60.71,+50.01,2568834,Weakening,Strong,44.30%,1,65.27,70.25,28%
+LH,"Laboratory Corp of America","Medical Services",375.32,-0.69%,8,Buy,"100% Buy",+53.90,+42.07%,336.59,353.84,313.64,375.16,55.23,+39.77,+47.57,678365,Average,Maximum,47.15%,0.78,363.63,386.69,51%
+MSGE,"Madison Square Garden Entmt Corp","Media Conglomerates",84,-4.51%,11,Buy,"100% Buy",+53.72,+53.51%,79.98,80.69,77.83,82.78,54.06,+51.21,+53.84,429279,Average,Good,73.30%,1.95,77.68,87.88,62%
+CTKB,"Cytek Biosciences Inc","Medical - Biomedical",6.31,-0.32%,10,Hold,"80% Buy",+51.84,+29.84%,5.39,5.95,4.99,6.39,50.93,+27.54,+22.92,1171415,Average,Strong,37.85%,0.7,5.72,7.05,44%
+CBLL,"Ceribell Inc","Medical Products",29.69,+2.13%,8,Buy,"100% Buy",+50.84,+41.85%,24.97,27.31,22.79,28.7,59.4,+39.55,+33.36,392186,Strongest,Maximum,61.63%,0.81,25.72,31.67,67%
+SGMT,"Sagimet Biosciences Inc Series A","Medical - Biomedical",10.53,+4.88%,5,Buy,"100% Buy",+50.83,+69.02%,9.76,9.78,8.88,10.08,54.95,+66.72,+75.84,1270830,Strengthening,Good,52.79%,0.56,9.25,10.92,77%
+SIRI,"Siriusxm Holdings Inc","Broadcast - Radio & TV",31.84,-0.06%,5,Buy,"88% Buy",+50.46,+46.39%,29.39,30.18,29.17,32.39,49.96,+44.09,+57.21,4605096,Weakening,Good,23.55%,0.85,31.08,33.69,29%
+CBOE,"CBOE Global Markets","Securities Exchanges",367.36,-1.90%,4,Buy,"100% Buy",+50.35,+45.19%,314.95,342.2,307.32,367.34,53.83,+42.89,+44.33,1171454,Average,Strong,56.21%,0.62,346.22,388.47,50%
+DGX,"Quest Diagnostics Inc","Medical - Outpatient & Hm Care",262.49,-0.74%,6,Buy,"88% Buy",+49.59,+43.78%,244.91,252.03,230.5,264.48,51.36,+41.48,+49.23,961419,Weakening,Strong,34.01%,0.81,256.06,272.89,38%
+PD,"Pagerduty Inc","Internet - Software",16.74,+2.39%,4,Buy,"88% Buy",+48.95,+28.77%,14.54,16.17,12.66,15.66,57.47,+26.47,+25.66,1990799,Average,Strong,68.96%,0.84,13.96,17.36,82%
+PK,"Park Hotels & Resorts Inc","REIT - Equity Trust Other",16.29,-3.44%,8,Buy,"88% Buy",+48.76,+49.72%,15.74,16.24,15.02,16.44,46.87,+47.42,+53.71,4176627,Weakening,Good,54.99%,0.85,15.42,17.46,43%
+AMGN,"Amgen Inc","Medical - Biomedical",474.83,+0.53%,5,Buy,"100% Buy",+48.13,+49.44%,431.02,452.55,403.82,467.32,55.75,+47.14,+43.04,2721857,Strongest,Maximum,66.61%,1.03,438.13,496.51,63%
+FTDR,"Frontdoor Inc","Building & Construction - Misc",88.85,-4.11%,2,Hold,"80% Buy",+47.37,+62.40%,84.19,88.81,79.19,93.27,40.65,+60.10,+51.98,636922,Average,Strong,31.53%,1.11,89.38,97.15,-7%
+AVPT,"Avepoint Inc Cl A","Internet - Software",17.55,-0.34%,10,Hold,"96% Buy",+45.99,+26.35%,14.89,16.49,13.65,17.5,52.15,+24.05,+24.32,2293750,Strengthening,Maximum,35.89%,0.86,15.83,19.18,51%
+TFX,"Teleflex Inc","Medical Instruments",165.15,-1.10%,7,Buy,"88% Buy",+45.40,+30.16%,140.85,148.59,137.46,165.27,57.46,+27.86,+33.29,721784,Strengthening,Maximum,46.98%,0.65,159.12,171.41,49%
+USFD,"US Foods Holding","Food - Misc & Diversified",112.57,-0.21%,7,Buy,"100% Buy",+44.64,+46.96%,103.71,106.01,99.64,111.09,59.53,+44.66,+47.43,2406937,Strengthening,Strong,62.32%,0.68,106.3,115.87,65%
+KYMR,"Kymera Therapeutics Inc","Medical - Biomedical",153.09,+0.03%,5,Buy,"88% Buy",+44.44,+70.71%,123.96,133.44,114.34,155.61,51.47,+68.41,+94.72,951722,Strengthening,Maximum,36.26%,0.83,112.04,199.17,47%
+LILAK,"Liberty Latin America Cl C","Wireless National",9.83,-2.96%,6,Buy,"100% Buy",+44.39,+14.57%,8.74,9.06,8.31,9.78,53.59,+12.27,+29.74,1358163,Average,Strong,72.12%,0.6,9.04,10.52,53%
+OSW,"Onespaworld Holdings Ltd","Leisure & Recreation Services",31.68,+0.51%,7,Buy,"88% Buy",+43.62,+54.91%,26.65,28.81,26.31,31.8,54.72,+52.61,+50.72,869227,Average,Strong,53.28%,0.98,30.19,33.41,46%
+LILA,"Liberty Latin America Cl A","Wireless National",9.82,-3.35%,5,Buy,"100% Buy",+43.31,+15.26%,8.79,9.08,8.33,9.8,53.01,+12.96,+30.85,466741,Average,Strong,73.94%,0.68,9.05,10.54,52%
+INFU,"Infusystems Holdings","Medical Products",14.29,-2.72%,5,Hold,"80% Buy",+42.91,+54.65%,13.09,14.22,11.8,14.68,46.87,+52.35,+57.28,163868,Weakening,Strong,33.31%,0.99,14.12,15.24,15%
+UFPT,"U F P Tech Inc","Medical Instruments",319.81,+0.02%,7,Buy,"100% Buy",+42.26,+45.74%,296.68,300.51,276.68,305.19,57.48,+43.44,+42.01,166375,Strengthening,Strong,78.45%,1.31,290.76,319.63,101%
+PGNY,"Progyny Inc","Medical Services",35.38,-2.83%,5,Buy,"88% Buy",+42.16,+32.46%,29.89,32.54,29.1,36.52,50.02,+30.16,+35.74,1295969,Weakening,Strong,39.13%,1.03,35.08,37.96,10%
+SAIL,"Sailpoint Inc","Internet - Software",24.33,-1.14%,6,Buy,"100% Buy",+41.99,+15.69%,20.16,21.44,18.45,23.38,54.57,+13.39,+18.24,4524019,Strongest,Maximum,46.40%,0.81,19.83,26.93,63%
+ABNB,"Airbnb Inc Cl A","Leisure & Recreation Services",185.78,-2.02%,3,Buy,"100% Buy",+41.72,+44.70%,172.71,175.75,161.56,180.89,55.4,+42.40,+34.85,4240397,Average,Strong,80.15%,1,169.54,192.23,72%
+ULCC,"Frontier Group Holdings Inc","Transportation - Airline",8.65,-5.67%,5,Buy,"100% Buy",+41.72,+50.70%,6.61,7,6.49,8.21,56.91,+48.40,+81.62,4292230,Strongest,Strong,59.99%,1.04,7.47,8.95,80%
+SIBN,"Si-Bone Inc","Medical Instruments",24.38,-2.40%,9,Buy,"88% Buy",+41.61,+31.15%,20.73,22.83,19.08,24.65,51.35,+28.85,+21.60,658531,Average,Maximum,32.71%,0.85,23.04,26.25,42%
+ULH,"Universal Logis Holdings","Transportation - Services",24.19,+0.37%,2,Hold,"80% Buy",+41.54,+39.58%,20.95,23.89,19.04,27.61,40.75,+37.28,+57.22,66713,Average,Strong,5.43%,0.93,24.2,31.03,0%
+TREX,"Trex Company","Building Products - Wood",51.01,-4.40%,6,Hold,"80% Buy",+41.47,+45.41%,48.14,50.78,46.68,52.66,45.31,+43.11,+43.38,1903688,Average,Good,33.86%,0.75,49.89,55.44,20%
+CPAY,"Corpay Inc","Financial Transaction Services",434.78,-0.30%,4,Hold,"80% Buy",+41.45,+37.55%,415.93,430.17,394.16,451.7,42.81,+35.25,+42.45,560393,Average,Strong,18.12%,1.68,429.38,474.02,12%
+SHO,"Sunstone Hotel Investors","REIT - Equity Trust Other",12.83,-2.58%,10,Hold,"80% Buy",+41.19,+39.00%,11.9,12.6,11.69,13.09,46.35,+36.70,+41.48,2278985,Weakening,Strong,38.45%,0.74,12.59,13.59,24%
+ALRM,Alarm.com,"Protection - Safety",67.56,+0.06%,7,Buy,"100% Buy",+40.76,+29.52%,59.62,63.8,55.35,66.97,56.26,+27.22,+30.39,471721,Strengthening,Maximum,56.85%,0.61,65.18,68.77,66%
+XHR,"Xenia Hotels & Resorts Inc","REIT - Equity Trust Other",21.05,-2.91%,5,Hold,"80% Buy",+40.13,+43.29%,19.86,20.76,19.58,21.97,40.83,+40.99,+46.84,793255,Weakening,Good,18.08%,1.23,21.22,22.72,-11%
+RHP,"Ryman Hospitality Properties REIT","REIT - Equity Trust Other",135.65,-3.53%,5,Hold,"80% Buy",+38.73,+38.43%,129.1,132.81,126.36,137.48,47.71,+36.13,+41.33,615295,Weakening,Good,54.48%,1.08,132.55,142.4,31%
+TPC,"Tutor Perini Corp","Building - Heavy Construction",96.63,-0.98%,6,Buy,"100% Buy",+38.52,+43.50%,88.45,88.89,84.75,95.51,55.25,+41.20,+42.15,590377,Average,Strong,74.07%,0.59,88.5,102.52,58%
+PVH,"Phillips-Van Heusen Corp","Textile - Apparel",94.24,+0.01%,7,Buy,"88% Buy",+37.52,+25.20%,84.11,90.13,83.05,95.44,51.03,+22.90,+38.58,1028673,Average,Good,41.87%,1.06,90.85,100.02,37%
+OPK,"Opko Health Inc","Medical Instruments",1.72,-2.27%,6,Buy,"88% Buy",+37.44,+24.64%,1.574,1.6508,1.4981,1.734,49.04,+22.34,+34.48,3336634,Weakening,Strong,43.51%,0.66,1.5363,1.9317,46%
+VRSN,"Verisign Inc","Internet Software Services",328.19,+1.06%,8,Buy,"100% Buy",+37.31,+35.62%,300.48,311.67,292.9,320.72,57.47,+33.32,+33.06,869380,Strongest,Strong,46.28%,0.68,301.62,339.82,70%
+DOCU,"Docusign Inc","Internet - Software",80.7,-1.51%,4,Buy,"100% Buy",+36.84,+13.49%,71.05,78.94,63.27,80.44,49.94,+11.19,+15.95,3540962,Average,Strong,38.80%,0.94,72.02,88.85,52%
+AMPH,"Amphastar Pharma","Medical - Generic Drugs",28.98,0.00%,4,Buy,"88% Buy",+36.82,+14.68%,25.17,27.86,23.18,29.39,50.68,+12.38,+6.19,537008,Weakening,Strong,32.84%,0.63,28.2,30.57,33%
+BLMN,"Bloomin' Brands Inc","Retail - Restaurants",10.61,+6.10%,4,Hold,"80% Buy",+36.61,+49.65%,9.81,10.11,9.24,10.68,51.27,+47.35,+69.93,2487641,Strengthening,Good,17.57%,0.87,9.73,11.64,46%
+QNST,"Quinstreet Inc","Internet Services - Delivery",20.71,-4.16%,8,Buy,"100% Buy",+36.48,+42.83%,17.97,18.14,16.56,19.66,57.94,+40.53,+42.09,867891,Strengthening,Strong,70.08%,0.92,17.12,22.2,71%
+COTY,"Coty Inc","Cosmetics & Toiletries",3.79,+4.12%,10,Sell,"72% Buy",+36.44,+17.70%,3.21,3.69,2.85,4.19,43.11,+15.40,+21.02,8470613,Strengthening,Strong,15.60%,1.14,3.65,4.73,13%
+RRC,"Range Resources Corp","Oil - US Exploration & Product",47.64,-1.24%,4,Hold,"64% Buy",+36.14,+30.84%,44.08,48.25,42.22,49.68,42.16,+28.54,+33.08,3457289,Weakening,Good,23.08%,0.96,47.18,52.18,9%
+PLMR,"Palomar Holdings Inc","Insurance - Proprty & Casualty",166.91,+2.29%,5,Buy,"100% Buy",+35.94,+31.85%,141.74,151.26,134.66,165.4,58.7,+29.55,+21.83,263572,Strengthening,Maximum,49.96%,1.09,156.94,173.86,59%
+CHYM,"Chime Financial Inc Cl A","Finance - Misc Services",33.64,-0.59%,7,Buy,"88% Buy",+35.93,+28.45%,30.58,31.47,26.72,33.78,51.62,+26.15,+31.62,6143562,Average,Strong,47.48%,0.82,30.46,37.11,48%
+DBX,"Dropbox Inc","Internet - Services",36.66,+0.27%,9,Buy,"100% Buy",+35.39,+29.45%,35.01,35.71,32.58,36.36,51.84,+27.15,+29.84,4163262,Strengthening,Strong,50.78%,0.93,33.39,39.33,55%
+GEN,"Gen Digital Inc","Technology Services",31,-1.02%,7,Buy,"100% Buy",+34.02,+12.03%,28.04,28.08,27.08,30.85,53.98,+9.73,+11.98,7648957,Average,Strong,56.94%,0.84,28.86,32.84,54%
+EXPD,"Expeditors Intl","Transportation - Services",199.36,-0.92%,10,Buy,"88% Buy",+32.96,+31.37%,190.97,197.06,182.19,199.75,49.49,+29.07,+31.76,1197514,Weakening,Strong,48.66%,0.72,188.38,211.12,48%
+PCTY,"Paylocity Holdings Corp","Internet - Software",176.02,-2.24%,3,Hold,"80% Buy",+32.82,+16.65%,159.47,172.47,143.81,180.09,46.63,+14.35,+13.39,724487,Weakening,Strong,38.04%,1.05,170.39,189.78,29%
+PI,"Impinj Inc","Electronics - Semiconductors",190.45,-0.74%,6,Buy,"88% Buy",+32.77,+31.05%,172.71,176.36,161.32,172.85,58.73,+28.75,+7.42,454759,Average,Good,88.44%,0.87,142.98,202.72,79%
+SGP,"Spyglass Pharma Inc","Medical - Biomedical",32.38,+3.68%,5,Buy,"100% Buy",+32.77,N/A,28.34,30.58,25.61,32.16,51.24,N/A,N/A,111758,Strongest,Strong,25.95%,1.22,29.28,35.03,54%
+HLF,"Herbalife Ltd","Retail - Drug Stores",17.53,-1.41%,9,Buy,"88% Buy",+32.65,+18.93%,13.77,15.34,13.29,17.31,57.14,+16.63,+33.97,1562148,Average,Strong,63.12%,0.93,15.02,19.6,55%
+MAR,"Marriot Int Cl A","Hotels & Motels",409.43,-2.01%,3,Hold,"80% Buy",+31.33,+37.06%,378.73,405.56,377.83,420.96,43.7,+34.76,+29.94,1538817,Average,Strong,31.36%,1.35,408.34,433.59,4%
+HCSG,"Healthcare Svcs Gp","Business Services",25.2,-1.64%,7,Buy,"88% Buy",+31.30,+30.10%,23.07,24.13,22.89,25.36,50.66,+27.80,+29.77,692692,Average,Strong,56.13%,0.91,24.47,26.26,41%
+CDW,"CDW Corp","IT Services",166.6,-0.73%,6,Hold,"80% Buy",+31.24,+14.95%,152.53,162.64,144.09,172.74,46.36,+12.65,+20.29,1772319,Weakening,Strong,33.99%,0.82,158.08,187.41,29%
+V,"Visa Inc","Financial Transaction Services",428.69,-0.17%,6,Buy,"100% Buy",+30.72,+23.25%,390.91,413.14,372.56,424.51,54.88,+20.95,+20.20,7189379,Average,Maximum,67.65%,1.23,403.54,445.48,60%
+EW,"Edwards Lifesciences Corp","Medical Instruments",105.5,-0.31%,2,Buy,"88% Buy",+30.35,+26.99%,93.18,97.88,91.19,105.56,57.31,+24.69,+21.72,4462991,Average,Maximum,44.16%,1.18,102.85,108.27,49%
+WAT,"Waters Corp","Medical Instruments",460.01,-0.17%,7,Buy,"88% Buy",+29.81,+19.38%,433.88,457.58,410.25,465.15,47.47,+17.08,+19.08,935366,Weakening,Strong,37.47%,0.8,439.95,490.35,40%
+ADP,"Automatic Data Processing","Internet - Software",308.4,-0.93%,5,Hold,"80% Buy",+29.80,+15.90%,285.46,299.57,266.91,312.97,48.42,+13.60,+17.86,2674787,Weakening,Strong,44.28%,0.91,299.95,326,32%
+CVCO,"Cavco Inds Inc","Building - Mobile Homes & RV",676.09,-1.77%,8,Buy,"88% Buy",+29.27,+13.24%,591.88,617.78,580.29,678.22,53.64,+10.94,+12.42,123827,Average,Strong,42.56%,1.19,629.35,727.09,48%
+ASND,"Ascendis Pharma ADR","Medical - Biomedical",264.99,-1.61%,5,Buy,"88% Buy",+29.06,+20.22%,251.57,254.43,248.81,271.92,47.86,+17.92,+22.24,694919,Weakening,Good,32.98%,1.12,256.54,287.29,27%
+ABM,"ABM Industries Inc","Business Services",53.09,-0.77%,3,Hold,"64% Buy",+28.76,+13.83%,50.81,53.22,48.27,54.51,42.23,+11.53,+23.48,502452,Weakening,Strong,15.21%,1.27,53.22,55.8,-5%
+CCEP,"Coca-Cola Europacific Partners Plc","Beverages - Soft",116.65,-0.55%,6,Hold,"80% Buy",+28.42,+28.47%,109.95,114.11,106.15,118.49,47.58,+26.17,+26.58,1838454,Weakening,Strong,38.24%,1.57,114.17,122.8,29%
+JOYY,"Joyy Inc ADR","Internet - Services",82.73,-1.45%,6,Buy,"88% Buy",+28.30,+28.64%,78.11,80.38,74.12,78.99,59.6,+26.34,+25.72,321357,Strengthening,Strong,88.28%,1.13,74.06,83.92,88%
+SJM,"J.M. Smucker Company","Food - Misc & Diversified",127.48,-2.11%,2,Hold,"64% Buy",+28.29,+25.51%,125.77,129.03,120.16,132.06,42.38,+23.21,+28.30,1576016,Weakening,Good,35.74%,1.14,127.03,137.09,5%
+CHD,"Church & Dwight Company","Consumer Prdts - Misc Staple",110.07,-1.36%,2,Hold,"80% Buy",+28.18,+30.09%,103.3,108.16,101.08,112.17,46.5,+27.79,+29.24,1989072,Average,Strong,28.89%,0.95,109.56,114.79,10%
+WWW,"Wolverine World Wide","Shoes and Related Apparel",22.45,-8.18%,4,Hold,"80% Buy",+28.16,+23.90%,21.01,22.39,19.69,25.11,40.39,+21.60,+21.66,1012551,Average,Strong,7.54%,1.37,23.45,26.78,-30%
+MO,"Altria Group",Tobacco,75.9,+0.65%,2,Buy,"88% Buy",+27.35,+29.19%,71.91,75.38,71.89,76.76,47.37,+26.89,+29.60,8633324,Average,Strong,41.35%,1.23,73.56,79.96,37%
+MHK,"Mohawk Industries","Textile - Home Furnishings",136.33,-3.67%,7,Hold,"64% Buy",+27.17,+21.19%,133.13,137.82,124.85,146.34,40.23,+18.89,+22.70,1013772,Weakening,Strong,3.71%,0.96,137.73,154.94,-8%
+RMNI,"Rimini Street Inc","Internet - Software",5.03,-0.98%,2,Buy,"88% Buy",+26.17,+22.38%,4.8,4.81,4.59,5.26,46,+20.08,+27.61,452109,Weakening,Good,41.14%,0.6,4.76,5.75,27%
+HNI,"Hon Industries Inc","Business Office Products",50.08,-0.44%,7,Buy,"100% Buy",+26.00,+20.27%,47.88,48.39,43.67,49.55,53.31,+17.97,+17.09,654984,Strengthening,Strong,53.91%,1.43,47.22,51.88,61%
+SMA,"Smartstop Self Storage REIT Inc","REIT - Equity Trust Other",38.43,-1.86%,5,Hold,"80% Buy",+25.91,+17.38%,35.25,37.28,34.22,39.78,45.17,+15.08,+22.18,808613,Average,Strong,20.01%,0.53,38.24,41.33,6%
+CSL,"Carlisle Companies Inc","Conglomerates - Div Operations",404.8,-2.37%,6,Buy,"100% Buy",+25.71,+22.28%,361.79,374.94,356.55,403.98,53.7,+19.98,+24.53,456739,Strengthening,Strong,55.98%,0.75,380.03,427.93,52%
+TMO,"Thermo Fisher Scientific","Medical Instruments",672.39,+0.16%,5,Hold,"64% Buy",+25.53,+17.49%,652.65,687.85,598.37,689.34,43.51,+15.19,+14.01,2151394,Weakening,Good,12.18%,0.77,664.61,714.06,16%
+VLTO,"Veralto Corporation","Waste Removal Svcs",116.52,+0.79%,4,Hold,"80% Buy",+25.52,+18.04%,103.87,111.18,98.37,118.32,51.26,+15.74,+14.75,1983113,Strengthening,Strong,11.99%,0.68,115.18,121.47,21%
+VNT,"Vontier Corp","Technology Services",42.88,-2.30%,7,Buy,"88% Buy",+25.16,+15.58%,35.97,39.47,33.69,44.61,48.83,+13.28,+13.30,1535043,Weakening,Strong,11.84%,0.99,42.16,47.06,15%
+ZS,"Zscaler Inc",Security,253.71,-1.66%,8,Buy,"100% Buy",+24.29,+7.38%,204.96,230.83,184.44,244.94,52.93,+5.08,+10.77,3451095,Strengthening,Strong,48.78%,0.5,175.14,314.75,56%
+ASUR,"Asure Software","Internet Services - Delivery",10.95,-2.93%,8,Buy,"88% Buy",+24.06,+22.90%,8.92,9.42,8.75,11.14,54.12,+20.60,+14.21,143931,Average,Maximum,39.20%,0.8,10.12,12.15,41%
+HLT,"Hilton Inc","Hotels & Motels",360.79,-1.20%,2,Hold,"80% Buy",+23.68,+28.74%,337.83,358.05,335.92,368.21,44.89,+26.44,+23.57,1854812,Average,Strong,37.54%,1.35,358.6,377.81,11%
+PG,"Procter & Gamble","Consumer Prdts - Misc Staple",172.72,-0.20%,5,Buy,"88% Buy",+23.65,+20.92%,155.38,165.04,152.53,173.03,55.69,+18.62,+18.49,9239913,Average,Maximum,48.07%,0.77,168.13,177.93,47%
+DRI,"Darden Restaurants","Retail - Restaurants",232.57,+0.28%,10,Hold,"80% Buy",+23.41,+27.59%,218.17,224.54,212.79,237.24,48.8,+25.29,+24.35,1229443,Strengthening,Strong,25.10%,1.2,226,248.49,29%
+CHH,"Choice Hotels International","Hotels & Motels",119.36,-4.60%,6,Hold,"80% Buy",+23.36,+30.75%,110.23,115.79,110.12,122.3,47.65,+28.45,+23.27,588875,Average,Strong,47.27%,0.92,117.97,126.62,16%
+MA,"Mastercard Inc","Financial Transaction Services",656.65,-0.71%,4,Buy,"88% Buy",+23.04,+14.81%,603.91,637.13,571.4,657.75,51.21,+12.51,+12.99,3278817,Weakening,Strong,59.16%,0.86,627.45,688.05,48%
+ITT,"ITT Inc","Conglomerates - Div Operations",218.62,-2.76%,11,Buy,"88% Buy",+22.98,+25.77%,207.12,209.05,202.58,219.78,50.22,+23.47,+23.97,911151,Strengthening,Good,60.02%,1.07,200.37,239.19,47%
+ZBH,"Zimmer Biomet Holdings","Medical Products",106.33,-0.34%,7,Buy,"100% Buy",+22.77,+16.09%,98.51,100.94,94.83,106.05,53.05,+13.79,+16.22,2238526,Strengthening,Maximum,42.49%,1.13,100.28,111.83,52%
+NDAQ,"Nasdaq Inc","Securities Exchanges",109.37,-1.76%,7,Buy,"88% Buy",+22.30,+16.89%,99.64,104.37,95.65,109.39,51.16,+14.59,+10.57,3493304,Weakening,Strong,49.54%,0.82,102.1,116.68,50%
+CCK,"Crown Cork & Seal Company","Containers - Metal & Glass",122.51,-0.71%,6,Buy,"100% Buy",+21.95,+25.23%,116.94,118.68,112.59,122.35,52.11,+22.93,+16.95,1003407,Strengthening,Strong,56.22%,0.98,118.06,126.64,52%
+AXTA,"Axalta Coating Systems Ltd","Chemical - Specialty",37.58,-1.24%,8,Buy,"100% Buy",+21.74,+20.49%,35.32,35.62,34.19,37.04,53.44,+18.19,+14.28,2116612,Strengthening,Strong,61.90%,0.58,34.16,39.92,59%
+ALLE,"Allegion Plc","Protection - Safety",182.51,-1.96%,2,Hold,"80% Buy",+21.46,+13.48%,168.54,178.79,157.02,188.76,44.1,+11.18,+12.60,1109775,Weakening,Strong,13.83%,0.73,182.51,195,0%
+CARS,"Cars.com Inc","Internet Commerce",13.12,-3.46%,7,Buy,"100% Buy",+21.09,+2.66%,11.73,11.83,11.3,12.85,55.98,+0.36,+5.51,947807,Strengthening,Good,72.31%,0.69,12.2,13.5,70%
+SPG,"Simon Property Group","REIT - Equity Trust Retail",225.96,-0.80%,3,Buy,"88% Buy",+21.02,+24.14%,217.66,220.34,216.68,230.16,46.82,+21.84,+20.04,1560817,Weakening,Good,18.08%,0.98,224.14,236.17,15%
+SIGI,"Selective Ins Group","Insurance - Proprty & Casualty",100.12,-0.02%,5,Hold,"80% Buy",+20.88,+21.65%,94.52,97.84,93.82,103.33,44.39,+19.35,+17.63,523261,Weakening,Strong,18.35%,0.65,100.49,106.18,-7%
+ACEL,"Accel Entertainment Inc",Gaming,13.33,-1.77%,3,Buy,"88% Buy",+20.21,+17.96%,12.12,12.51,12.2,13.52,51.37,+15.66,+14.80,374008,Weakening,Strong,37.89%,0.74,13.13,13.91,26%
+CME,"CME Group","Securities Exchanges",315.01,+0.12%,3,Buy,"88% Buy",+19.98,+15.16%,287.09,303.67,277.11,315.3,52.9,+12.86,+13.32,2456619,Average,Strong,64.90%,1.28,303.95,326.64,49%
+SKY,"Champion Homes Inc","Building - Mobile Homes & RV",97.65,-1.85%,11,Buy,"100% Buy",+19.91,+11.04%,88.06,88.69,84.76,95.87,56.21,+8.74,+13.53,652730,Strengthening,Strong,72.06%,0.82,90.02,101.72,65%
+WMG,"Warner Music Group Corp Cl A","Movie & TV Production & Dist",33.3,-1.22%,6,Buy,"100% Buy",+19.66,+19.83%,29.4,31.46,29.51,32.92,59.41,+17.53,+6.55,2207275,Strengthening,Strong,67.50%,0.96,31.96,33.87,70%
+EXR,"Extra Space Storage Inc","REIT - Equity Trust Other",155.56,-1.31%,5,Hold,"80% Buy",+19.08,+15.68%,146.6,150.92,146.17,158.67,46.3,+13.38,+17.43,1225269,Average,Strong,22.05%,0.78,154.46,162.89,13%
+U,"Unity Software Inc","Internet - Software",49.65,-5.77%,4,Buy,"88% Buy",+18.72,+7.56%,43.97,46.62,38.83,50.37,50.19,+5.26,+10.38,11138663,Weakening,Strong,59.50%,1,45.6,55.13,42%
+MRSH,"Marsh & Mclennan Companies","Business Services",208.08,-1.22%,5,Hold,"80% Buy",+18.64,+11.74%,192.05,200.24,184.17,211.43,49.28,+9.44,+10.13,2646501,Average,Strong,30.34%,1.23,203.27,219.59,30%
+BWIN,"The Baldwin Insurance Group Inc","Insurance - Life",32.24,+0.03%,7,Buy,"100% Buy",+18.52,+33.89%,31.24,32.05,28.35,32.2,57.46,+31.59,+32.14,1884687,Average,Good,34.44%,0.96,32.09,32.31,67%
+SPOT,"Spotify Technology S.A.","Internet - Software",619.63,-2.26%,8,Buy,"100% Buy",+18.50,+3.65%,550.08,583.66,525.78,618.47,52.92,+1.35,+4.67,1825413,Average,Strong,65.14%,1.15,578.26,658.69,51%
+TNL,"Travel + Leisure Co.","Leisure & Recreation Services",80.74,-2.44%,10,Buy,"88% Buy",+17.37,+13.85%,72.06,74.27,71.94,81.64,52.98,+11.55,+12.45,794540,Average,Strong,40.17%,0.82,77.34,85.94,40%
+CLX,"Clorox Company","Consumer Prdts - Misc Staple",111.18,-1.95%,6,Buy,"88% Buy",+17.16,+6.89%,97.15,98.68,96.33,110.12,58.85,+4.59,+8.23,2772548,Average,Strong,74.40%,0.74,103.84,116.4,58%
+NVRI,"Enviri Corporation","Waste Removal Svcs",23.46,-1.39%,4,Buy,"88% Buy",+16.88,+29.47%,21.75,22.11,21.54,24.26,48.76,+27.17,+28.89,843958,Weakening,Good,16.25%,0.48,23.15,25.36,14%
+EXLS,"Exlservice Holdings","IT Services",43.89,-0.81%,6,Buy,"88% Buy",+16.85,+5.40%,38.64,41.98,35.09,44.18,50.88,+3.10,+1.39,2300915,Weakening,Strong,45.29%,0.67,41.46,46.89,45%
+OMC,"Omnicom Group Inc","Advertising Marketing Services",89.74,-0.23%,10,Hold,"80% Buy",+16.63,+11.83%,83.5,85.16,81.04,90.52,50.85,+9.53,+9.10,3595085,Average,Strong,45.17%,0.85,84.82,96.22,43%
+ICE,"Intercontinental Exchange","Securities Exchanges",177.43,-1.45%,4,Buy,"100% Buy",+16.40,+8.71%,162.19,169.07,155.01,176.91,53.51,+6.41,+7.52,3630063,Average,Strong,61.31%,0.95,169.49,184.34,53%
+TGLS,"Tecnoglass Inc","Building & Construction - Misc",54.77,-4.03%,9,Buy,"88% Buy",+16.27,+2.93%,42.73,45.41,43,53.6,57.18,+0.63,+6.81,405251,Strengthening,Strong,61.23%,0.55,44.43,62.77,56%
+ECL,"Ecolab Inc","Chemical - Specialty",301.91,-0.37%,4,Hold,"80% Buy",+15.65,+14.53%,288.95,298.99,280.97,306.23,46.85,+12.23,+12.97,1492488,Average,Strong,25.45%,0.72,296.03,316.42,29%
+MMM,"3M Company","Conglomerates - Div Operations",181.51,-2.70%,7,Hold,"80% Buy",+15.42,+7.47%,176.21,179.04,169.85,186.82,43.95,+5.17,+11.34,3576520,Average,Strong,28.07%,0.86,176.99,196.64,23%
+OGE,"Oge Energy Corp","Utility - Electric Power",49.83,+0.50%,3,Hold,"80% Buy",+15.23,+15.75%,48.06,49.63,48.06,51.24,41.32,+13.45,+14.67,1695108,Average,Good,11.83%,0.79,49.95,52.52,-5%
+AJG,"Arthur J. Gallagher & Company","Insurance - Brokers",273.03,-1.16%,4,Hold,"80% Buy",+14.49,+6.91%,259.88,270.05,247.8,284.32,42.85,+4.61,+3.47,1701597,Weakening,Strong,8.10%,1.3,272.36,296.28,3%
+III,"Information Svcs Group",Consulting,6.15,+0.82%,6,Buy,"88% Buy",+14.15,+1.65%,5.54,6.08,5.09,6.24,47.74,-0.65,+4.37,251816,Weakening,Strong,40.69%,0.89,5.82,6.67,39%
+ROP,"Roper Industries","IT Services",456.88,-2.27%,5,Hold,"80% Buy",+14.12,+2.47%,418.5,446.14,391.7,476.99,41.66,+0.17,+0.61,1020417,Weakening,Good,21.71%,0.69,455.23,498.75,4%
+SAM,"Boston Beer Company","Beverages - Alcohol",219.69,-1.08%,2,Buy,"88% Buy",+14.07,+8.21%,190.83,204.56,186.27,216.78,57.69,+5.91,+10.56,242844,Strengthening,Good,71.30%,0.92,208.05,225.52,67%
+MSCI,"MSCI Inc","Finance - Investment Mgmt",632.39,-1.26%,4,Buy,"88% Buy",+13.62,+14.75%,591.16,621.76,592.68,644.03,46.4,+12.45,+8.19,617864,Weakening,Strong,41.26%,0.65,613.04,675.01,31%
+EL,"Estee Lauder Companies","Cosmetics & Toiletries",108.53,-0.58%,5,Buy,"88% Buy",+12.57,+4.26%,100.49,107.23,94.83,109.86,47.62,+1.96,+1.61,3703192,Average,Strong,41.93%,0.69,99.59,120.13,44%
+ULTA,"Ulta Beauty Inc","Retail - Misc & Diversified",631.53,-0.86%,3,Buy,"88% Buy",+12.33,+4.98%,580.6,626.64,546.47,643.58,46.76,+2.68,+2.35,668176,Weakening,Strong,27.78%,1.89,617.48,669.68,27%
+PLUS,"Eplus Inc","Business Software Services",96.65,-0.33%,6,Buy,"88% Buy",+12.27,+5.34%,92.72,95.42,89.83,97.86,48.59,+3.04,+8.18,223199,Weakening,Strong,32.92%,0.81,92.12,103.6,39%
+KR,"Kroger Company","Retail - Supermarket",68.34,+2.12%,2,Buy,"72% Buy",+11.65,+8.15%,62.37,66.56,62.03,68.63,51.5,+5.85,+7.35,6905381,Strengthening,Good,37.60%,1.08,65.86,71.41,45%
+RCL,"Royal Caribbean Cruises Ltd","Leisure & Recreation Services",316,-4.51%,6,Buy,"88% Buy",+11.47,+13.32%,295.07,308.04,292.36,320.51,48.14,+11.02,+11.26,2476601,Weakening,Strong,55.81%,0.91,299.12,341.91,39%
+COR,"Cencora Inc","Medical Services",357.74,-1.10%,3,Buy,"100% Buy",+11.30,+3.39%,329.89,342.09,313.95,352.22,56.79,+1.09,+3.89,1498086,Average,Good,79.33%,1.02,337.72,366.71,69%
+FRHC,"The Awareness Group","Finance - Misc Services",185.48,+0.66%,6,Hold,"64% Buy",+11.26,+35.61%,166.37,170.63,159.81,165.33,57.3,+33.31,+50.40,142544,Average,Good,85.81%,1.21,135.74,194.93,84%
+SONO,"Sonos Inc","Audio & Video Products",18.37,+0.66%,7,Buy,"100% Buy",+11.25,-0.27%,16.81,17.64,16.13,18.17,52.04,-2.57,+2.58,1733877,Average,Strong,43.82%,0.79,16.58,19.76,56%
+HURN,"Huron Consulting",Consulting,182.02,+0.15%,8,Hold,"80% Buy",+10.88,+1.40%,165.66,177.48,145.5,177.39,54.98,-0.90,+3.24,294021,Weakening,Strong,67.78%,0.36,166.46,188.32,71%
+ARL,"American Realty Investors","Real Estate Operations",20.74,-13.76%,2,Hold,"96% Buy",+10.62,+35.56%,17.06,18.67,16.85,19.25,54.87,+33.26,+27.11,7494,Strengthening,Strong,73.56%,1.3,15.98,22.52,73%
+IRON,"Disc Medicine Inc","Medical - Biomedical",81.96,-0.87%,5,Buy,"88% Buy",+9.17,-10.77%,76.15,77.43,74.61,83.55,48.38,-13.07,+1.18,652050,Weakening,Good,43.39%,0.5,73.18,93.92,42%
+WTW,"Willis Towers Watson Public","Insurance - Brokers",339.57,-3.05%,5,Hold,"80% Buy",+9.13,+3.87%,326.28,329.05,306.57,346.79,47.23,+1.57,+1.31,617229,Average,Good,45.36%,1.05,326.67,366.91,32%
+PCOR,"Procore Technologies Inc","Internet - Software",74.17,-1.51%,5,Buy,"88% Buy",+8.86,-0.38%,62.23,68.87,56.4,76.69,48.2,-2.68,-0.06,2880974,Weakening,Strong,34.82%,0.67,71.02,82.36,28%
+GHC,"Graham Holdings Company",Schools,1197.65,+0.23%,3,Sell,"56% Buy",+8.64,+7.13%,1190.12,1218.44,1173.49,1248.08,40.42,+4.83,+6.99,24542,Average,Good,15.13%,0.94,1191.83,1304.34,5%
+HEI.A,"Heico Corp Cl A","Aerospace - Defense Equipment",263.79,-0.37%,5,Buy,"72% Buy",+8.40,+8.92%,245.58,243.84,245.01,254.21,59.57,+6.62,+2.47,318927,Strengthening,Good,66.94%,0.87,238.72,269.7,81%
+DXC,"Dxc Technology Company","IT Services",14.32,-1.78%,6,Buy,"72% Buy",+7.63,-5.60%,12.74,14.47,11.55,14.69,45.36,-7.90,-4.28,3964199,Weakening,Strong,34.25%,0.52,13.5,15.89,34%
+KSS,"Kohl's Corp","Retail - Regional Dept Stores",22.75,+2.34%,6,Hold,"64% Buy",+7.51,-2.23%,20.93,23.55,19.29,24.7,42.89,-4.53,+9.43,4721398,Average,Strong,18.85%,1.05,20.68,28.72,26%
+GXO,"Gxo Logistics Inc","Transportation - Air Freight",55.4,-2.09%,4,Buy,"72% Buy",+7.32,+4.25%,49.99,52.58,50.02,56.4,49.36,+1.95,+3.21,1355892,Average,Good,41.51%,1.07,52.52,60.28,37%
+KNSL,"Kinsale Capital Group Inc","Insurance - Proprty & Casualty",398.26,+1.14%,4,Hold,"80% Buy",+7.24,+1.66%,372.94,381.9,354.97,404.05,50.52,-0.64,-0.20,265733,Strengthening,Strong,32.18%,1.27,390.37,417.74,29%
+FSV,"Firstsrvce Sub VT Sh","Real Estate Operations",157.07,-0.78%,5,Buy,"88% Buy",+7.12,+1.64%,143.36,148.42,141.84,158.23,52.3,-0.66,-1.04,199792,Average,Good,40.97%,1.34,151.85,164.61,41%
+IDXX,"Idexx Laboratories","Medical Instruments",692.53,-2.54%,5,Buy,"88% Buy",+7.09,-1.66%,590.91,638.02,578.7,706.35,51.35,-3.96,+0.34,585899,Weakening,Strong,45.06%,0.83,680.32,732.37,23%
+CSTL,"Castle Biosciences Inc","Medical - Biomedical",35.63,-0.08%,7,Buy,"100% Buy",+6.29,-7.77%,33.39,34.46,29.56,34.88,52.28,-10.07,-10.44,404346,Average,Good,60.29%,0.84,31.59,38.18,61%
+FOX,"Fox Corp Cl B","Broadcast - Radio & TV",62.34,-1.35%,4,Buy,"100% Buy",+5.47,-1.17%,58.21,59,56.57,60.34,57.83,-3.47,-6.02,1394689,Strengthening,Good,80.20%,1,55.78,64.89,72%
+FOXA,"Fox Corp Cl A","Broadcast - Radio & TV",69.59,-1.25%,4,Buy,"100% Buy",+5.35,-2.12%,65.18,66.04,63.21,67.37,57.61,-4.42,-6.79,5457330,Strengthening,Good,78.88%,0.68,62.38,72.37,72%
+EVER,"Everquote Inc Cl A","Internet - Software",28.39,-2.04%,4,Buy,"88% Buy",+5.25,+2.34%,24.71,25.67,23.68,28.53,53.3,+0.04,+3.12,769550,Weakening,Strong,57.92%,0.59,27.18,29.88,45%
+OPCH,"Option Care Health Inc","Medical - Outpatient & Hm Care",31.53,-0.10%,3,Hold,"80% Buy",+4.64,-5.14%,27.42,31.31,25.33,31.59,58.72,-7.44,-3.07,3173124,Average,Good,48.15%,0.77,31.44,31.73,31%
+G,"Genpact Ltd","IT Services",43.31,-1.55%,6,Hold,"80% Buy",+4.22,-9.36%,38.03,40.93,35.54,44.04,49.7,-11.66,-9.45,2400494,Average,Strong,44.79%,1.42,40.95,47.13,38%
+TYL,"Tyler Technologies","Internet Software Services",411.16,-0.60%,2,Buy,"88% Buy",+3.69,-9.76%,365.27,394.41,344.86,416.1,49.85,-12.06,-11.46,741011,Weakening,Good,38.12%,0.74,402.1,430.09,32%
+CHKP,"Check Point Software",Security,169.08,-0.72%,10,Buy,"100% Buy",+3.00,-11.99%,142.31,152.46,138.14,165.59,56.68,-14.29,-10.91,1329023,Strengthening,Strong,48.93%,0.55,145.51,185.66,59%
+TARS,"Tarsus Pharmaceuticals Inc","Medical - Biomedical",79.66,+6.10%,5,Buy,"100% Buy",+0.70,-2.08%,73.67,74.92,69.64,78.93,53.79,-4.38,-4.74,803820,Strongest,Strong,30.46%,0.76,73.06,84.81,56%
+SRZN,"Consonance-Hfw Acq Corp","Medical - Drugs",32.71,+5.14%,4,Buy,"88% Buy",-1.42,+33.02%,26.16,29.59,25.56,31.94,55.2,+30.72,+42.70,288569,Strengthening,Strong,37.88%,0.96,29.23,34.66,64%
+BR,"Broadridge Financial Solutions","Internet - Software",193.83,-1.59%,3,Buy,"100% Buy",-1.75,-15.74%,175.27,182.08,165.59,187.22,59.12,-18.04,-15.18,1326397,Average,Good,84.18%,1.49,175.26,199.18,78%
+ZIP,"Ziprecruiter Inc Cl A","Business Services",6.53,-4.11%,5,Buy,"100% Buy",-7.43,+25.58%,4.7,5.22,4.33,6.3,57.54,+23.28,+65.41,957482,Strongest,Maximum,74.27%,1.08,5.72,6.88,70%
+EPAM,"Epam Systems Inc","IT Services",152.38,-1.74%,4,Hold,"80% Buy",-8.03,-27.31%,126.91,144.92,114.97,159.97,44.81,-29.61,-27.65,1494071,Average,Good,15.58%,1.08,149.91,170.03,12%
+LAW,"CS Disco Inc","Internet - Software",5.78,+0.17%,2,Hold,"80% Buy",-13.50,-33.33%,4.84,5.48,4.49,6.13,46.66,-35.63,-27.55,300146,Average,Good,20.06%,1.13,5.6,6.67,17%
+SMRT,"Smartrent Inc","Technology Services",1.68,+0.60%,9,Buy,"100% Buy",-16.77,-18.84%,1.3468,1.4474,1.2721,1.606,57.72,-21.14,-18.86,1319162,Strongest,Strong,54.31%,1.38,1.416,1.796,69%
+PRME,"Prime Medicine Inc","Medical - Biomedical",3.97,-5.25%,6,Buy,"72% Buy",-21.25,-3.17%,3.67,4.12,3.54,4.23,45.59,-5.47,+12.38,3514049,Weakening,Good,30.86%,0.54,3.47,4.98,33%
+SMMT,"Summit Therapeu ADR","Medical - Drugs",23,-4.01%,6,Buy,"88% Buy",-44.61,+30.90%,16.08,17.12,15.82,18.8,58.42,+28.60,+29.47,5882915,Strengthening,Good,72.76%,0.63,3.5,34.1,64%
+"Downloaded from Barchart.com as of 12-14-2026 09:10pm CST"
