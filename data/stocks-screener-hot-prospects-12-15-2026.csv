@@ -1,0 +1,39 @@
+Symbol,Name,Industry,Latest,%Change,"1M #Hi",Trend,Opinion,"Wtd Alpha","52W %Chg","100D MA","50D MA","150D MA","20D MA","14D RSI","1Y vs IDX","YTD vs IDX","200D Avg Vol",Direction,Strength,"14D Stoch %K","50D RelVol","BB Lower","BB Upper",BB%
+XERS,"Xeris Pharmaceuticals Inc","Medical - Drugs",20.24,+5.53%,10,Buy,"100% Buy",+191.24,+187.09%,11.43,14.37,10.04,18.15,77.75,+185.96,+157.13,2222405,"Top 1%","Top 1%",84.05%,1.44,16.35,19.94,108%
+BB,"Blackberry Ltd","Internet - Software",11.16,+4.69%,7,Buy,"100% Buy",+133.70,+162.59%,8.75,9.16,8.94,9.7,64.85,+161.46,+193.76,19605014,Strongest,Good,80.65%,1.49,7.42,11.97,82%
+S,"Sentinelone Inc Cl A",Security,31.83,+4.95%,9,Buy,"100% Buy",+127.04,+114.49%,23.42,25.19,21.31,27.42,65.98,+113.36,+111.50,9297646,Strongest,"Top 1%",73.32%,0.86,19.7,35.14,79%
+PANW,"Palo Alto Networks",Security,439.64,+2.21%,7,Buy,"100% Buy",+126.37,+136.52%,370.9,378.28,346.28,402.45,60.71,+135.39,+137.98,7389459,Average,Strong,68.95%,0.82,303.53,501.37,69%
+CARL,"Carlsmed Inc","Medical Information Systems",25.6,+0.12%,11,Buy,"100% Buy",+123.20,+98.30%,16.2,17.7,14.56,21.65,73.16,+97.17,+106.59,152235,Strongest,"Top 1%",81.43%,1.7,14.91,28.39,79%
+TENB,"Tenable Holdings Inc","Internet - Software",52.39,+0.34%,8,Buy,"100% Buy",+121.87,+111.68%,40.42,45.58,37.22,49.53,57.47,+110.55,+121.95,3674181,Strengthening,Maximum,61.81%,0.73,39.25,59.8,64%
+NTSK,"Netskope Inc Cl A","Internet - Software",34.05,+3.78%,8,Buy,"100% Buy",+118.42,+78.74%,20.26,25.15,17.23,29.96,62.98,+77.61,+93.43,6263563,Strongest,Maximum,69.05%,0.94,19.95,39.97,70%
+OKTA,"Okta Inc Cl A",Security,206.54,+5.20%,6,Buy,"100% Buy",+113.98,+134.17%,184.72,203.09,163.81,205.55,51.37,+133.04,+138.16,3907667,Strongest,Strong,24.64%,0.53,179.79,231.3,52%
+AMC,"AMC Entertainment Holdings","Leisure & Recreation Services",3.87,+3.48%,6,Buy,"100% Buy",+112.75,+96.45%,2.9,3.14,2.58,3.22,68.03,+95.32,+147.38,31821480,"Top 1%",Maximum,88.17%,1.18,2.53,3.9,98%
+ATEN,"A10 Networks Inc","Internet - Software",37.94,+1.72%,10,Buy,"72% Buy",+112.29,+113.15%,28.25,29.58,29.87,34.35,65.89,+112.02,+113.77,1240379,Strengthening,Strong,72.45%,1.28,28.45,40.24,80%
+EGG,"Enigmatig Limited Cl A","Business Services",13.27,+11.23%,12,Buy,"88% Buy",+111.95,+268.61%,5.28,7.29,6.07,10.56,77.76,+267.48,+152.06,246622,Strongest,Maximum,68.12%,6.49,6.86,14.25,87%
+FENC,"Fennec Pharmaceuticals Inc","Medical - Biomedical",16.71,+7.25%,8,Buy,"100% Buy",+111.18,+109.92%,11.61,12.07,11.03,14.4,80.83,+108.79,+116.31,244190,"Top 1%","Top 1%",91.96%,3.43,12.55,16.24,113%
+SGHT,"Sight Sciences Inc","Medical Instruments",13.53,+0.37%,11,Buy,"100% Buy",+104.97,+62.82%,9.1,10.34,7.76,11.84,72.14,+61.69,+69.92,314965,Strongest,"Top 1%",95.86%,2.24,9.84,13.84,92%
+DCBO,"Docebo Inc","Internet - Software",35.88,+1.93%,7,Buy,"100% Buy",+95.40,+63.61%,26.9,30.56,23.93,32.73,63.21,+62.48,+60.92,106690,"Top 1%","Top 1%",83.44%,0.81,27.67,37.8,81%
+BNED,"Barnes & Noble Education Inc C","Consumer Prdts - Misc Discr",16.81,+5.06%,7,Buy,"100% Buy",+95.16,+95.01%,12.48,13.06,12.04,13.4,83.77,+93.88,+82.22,269996,"Top 1%",Maximum,90.57%,2.57,10.47,16.33,108%
+AXGN,"Axogen Inc","Medical Instruments",63.95,+1.80%,11,Buy,"100% Buy",+94.66,+114.74%,48.06,50.4,46.04,60.71,66.73,+113.61,+94.69,1286012,Strongest,Maximum,75.75%,0.65,55.14,66.28,79%
+SEPN,"Septerna Inc","Medical - Biomedical",51.48,+2.92%,8,Buy,"100% Buy",+94.09,+89.40%,41.39,43.6,38.44,46.16,63.57,+88.27,+83.95,382909,"Top 1%",Maximum,75.89%,0.71,37.69,54.64,81%
+RDWR,"Radware Ltd","Internet - Software",42.8,+5.91%,11,Buy,"100% Buy",+93.73,+80.13%,31.28,33.97,30.63,37.95,66.33,+79.00,+76.97,315631,"Top 1%","Top 1%",70.28%,1.79,30.64,45.26,83%
+TLS,"Telos Corp","IT Services",10.44,+5.78%,11,Buy,"100% Buy",+85.94,+92.27%,5.56,6.7,5.24,8.79,73.12,+91.14,+104.01,830703,"Top 1%","Top 1%",84.78%,1.01,6.69,10.9,89%
+CRCT,"Cricut Inc Cl A","Technology Services",9.79,+2.09%,8,Buy,"100% Buy",+79.92,+89.73%,6.79,7.9,5.97,9.14,65.89,+88.60,+97.08,759549,Strongest,"Top 1%",69.91%,1.32,8.14,10.14,83%
+IRWD,"Ironwood Pharmaceuti","Medical - Drugs",6.05,+2.11%,9,Buy,"100% Buy",+79.02,+68.66%,4.35,4.53,4.17,5.49,74.17,+67.53,+78.97,2450184,"Top 1%",Maximum,70.55%,1.22,4.49,6.49,78%
+POWW,"Outdoor Holding Company","Aerospace - Defense Equipment",2.95,+6.50%,6,Buy,"100% Buy",+70.36,+48.24%,2.35,2.48,2.28,2.74,65.08,+47.11,+71.81,708133,"Top 1%","Top 1%",66.84%,5.58,2.52,2.95,100%
+SWBI,"Smith & Wesson Brands Inc","Leisure & Recreational Prdcts",17.44,+4.12%,5,Buy,"88% Buy",+66.17,+62.53%,14.43,14.98,14.66,15.82,64.91,+61.40,+76.00,678046,Strongest,Strong,64.89%,3.03,14.52,17.11,113%
+VRDN,"Viridian Therapeutics Inc","Medical - Biomedical",40.08,+0.78%,10,Buy,"100% Buy",+64.64,+21.34%,25.48,29,22.87,36.51,75.15,+20.21,+28.09,2345883,Strongest,Maximum,84.27%,0.64,29.54,43.48,76%
+NET,"Cloudflare Inc Cl A","Internet - Software",343.54,+10.27%,6,Buy,"100% Buy",+61.31,+74.65%,312.24,314.81,288.79,322.9,54.6,+73.52,+73.55,4045280,Strongest,Strong,45.24%,2.61,257.26,388.55,66%
+GTN,"Gray Media Inc","Broadcast - Radio & TV",7.31,+2.24%,7,Buy,"100% Buy",+57.00,+42.50%,5.09,5.49,4.72,6.49,73.81,+41.37,+50.33,1301989,Strongest,"Top 1%",88.67%,1.4,5.23,7.75,83%
+MOBI,"Mobia Medical Inc","Medical Instruments",18.91,+3.47%,9,Buy,N/A,+56.80,N/A,11.6,12.37,11.98,15.35,74.83,N/A,N/A,N/A,N/A,N/A,90.92%,1.42,10.62,20.07,88%
+CBLL,"Ceribell Inc","Medical Products",30.3,+2.05%,9,Buy,"100% Buy",+55.10,+38.36%,25.1,27.42,22.88,28.89,62.87,+37.23,+37.47,393152,"Top 1%",Maximum,67.12%,0.81,26.03,31.75,75%
+KOD,"Kodiak Sciences Inc","Medical - Biomedical",123.09,+3.40%,7,Buy,"100% Buy",+51.50,+434.71%,73.64,102.59,61.46,112.65,67,+433.58,+339.54,1177583,Strongest,Maximum,72.08%,3.58,95.53,129.78,80%
+BBIO,"Bridgebio Pharma Inc","Medical - Generic Drugs",91.07,+0.49%,7,Buy,"100% Buy",+29.71,+22.23%,76.57,77.18,75.22,86.4,66.6,+21.10,+18.36,2772759,Strongest,Strong,84.62%,1.45,75.84,96.96,72%
+ZS,"Zscaler Inc",Security,258.48,+1.88%,8,Buy,"100% Buy",+27.55,+12.23%,206.12,231.97,185.19,248.33,54.56,+11.10,+14.22,3436283,Strengthening,Strong,44.38%,0.46,182.91,313.74,58%
+INDP,"Indaptus Therapeutics Inc","Medical - Drugs",5.16,+7.50%,5,Buy,"100% Buy",+26.43,+123.38%,2.57,3.18,2.58,3.5,74.76,+122.25,+76.62,694745,"Top 1%",Maximum,84.82%,1.63,2.21,4.79,115%
+TAC,"Transalta Corp","Utility - Electric Power",14.97,+1.22%,6,Buy,"88% Buy",+24.46,+9.35%,12.77,13.27,13.04,13.67,67.32,+8.22,+17.73,1618644,Strongest,Strong,69.31%,0.72,11.94,15.4,88%
+SBGI,"Sinclair Inc","Media Conglomerates",16.88,+0.75%,5,Buy,"88% Buy",+17.33,+4.49%,14.03,14.28,14.02,15.81,64.98,+3.36,+9.59,549058,Strongest,Strong,80.73%,0.79,13.99,17.62,79%
+TKO,"Tko Group Holdings Cl A","Movie & TV Production & Dist",220.9,+0.88%,10,Buy,"56% Buy",+11.98,+6.48%,188.85,189.61,191.01,200.56,72.96,+5.35,+4.99,1281870,Strongest,Strong,96.21%,1.07,175.64,225.48,91%
+PRCT,"Procept Biorobotics Corp","Medical Instruments",29.58,+1.06%,8,Buy,"72% Buy",+11.21,-18.06%,21.17,22.49,21.94,26.21,68.7,-19.19,-6.68,1466265,Strongest,Strong,81.37%,0.85,22.96,29.46,102%
+LFTO,"Liftoff Mobile Inc","Advertising Marketing Services",28.67,+2.71%,6,Buy,N/A,-0.45,N/A,19.81,20.22,0,25.03,69.49,N/A,N/A,N/A,N/A,N/A,90.69%,2.09,21.61,28.44,103%
+"Downloaded from Barchart.com as of 12-15-2026 09:07pm CST"
